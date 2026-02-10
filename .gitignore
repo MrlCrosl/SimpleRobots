@@ -1,0 +1,63 @@
+# =============== Unity Generated Files ===============
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+ProjectSettings/EditorBuildSettings.asset
+
+# =============== Visual Studio / Rider ===============
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+.vscode/
+.idea/
+*.unityproj
+
+# =============== Unity Asset Store ===============
+*.unitypackage
+
+# =============== Addressables ===============
+/Library/com.unity.addressables/
+/Assets/AddressableAssetsData/*/addressables_content_state.bin
+Assets/StreamingAssets/aa/
+
+# =============== Cache ===============
+/Library/PackageCache/
+/Packages/packages-lock.json
+
+# =============== Crash Reports ===============
+sysinfo.txt
+
+# =============== Builds ===============
+*.apk
+*.aab
+*.ipa
+*.exe
+*.zip
+
+# =============== OS Files ===============
+.DS_Store
+Thumbs.db
+
+# =============== Logs ===============
+*.log
+*.stacktrace
+
+# =============== Rider / JetBrains ===============
+.idea/
+*.iml
+
+# =============== Auto-generated meta files ===============
+*.pidb
+*.mdb
+*.booproj
+
+# =============== Collaborate (old Unity teams) ===============
+.collab/
