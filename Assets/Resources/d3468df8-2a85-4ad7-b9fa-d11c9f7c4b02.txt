@@ -1,0 +1,44 @@
+[
+  {
+    "Id": 886007070,
+    "NodePos": {
+      "x": 260.0,
+      "y": 173.0,
+      "z": 0.0
+    },
+    "NodeCommand": {
+      "$type": "SimpleRobots.Commands.RendererColorCommand, Assembly-CSharp",
+      "m_rendererColorData": {
+        "Duration": 0.1,
+        "Ease": 2,
+        "TargetColor": "FF0000"
+      },
+      "Completed": null
+    },
+    "NextNodeId": 1981577585,
+    "PreviousNodeId": -1
+  },
+  {
+    "Id": 1981577585,
+    "NodePos": {
+      "x": 740.0,
+      "y": 192.0,
+      "z": 0.0
+    },
+    "NodeCommand": {
+      "$type": "SimpleRobots.Commands.MoveCommand, Assembly-CSharp",
+      "m_moveCommandData": {
+        "Duration": 3.0,
+        "Ease": 4,
+        "TargetPosition": {
+          "x": -1.0,
+          "y": -1.0,
+          "z": -1.0
+        }
+      },
+      "Completed": null
+    },
+    "NextNodeId": -1,
+    "PreviousNodeId": 886007070
+  }
+]

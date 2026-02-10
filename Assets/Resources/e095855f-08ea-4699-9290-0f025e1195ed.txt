@@ -1,0 +1,49 @@
+[
+  {
+    "Id": 983972920,
+    "NodePos": {
+      "x": 288.0,
+      "y": 292.0,
+      "z": 0.0
+    },
+    "NodeCommand": {
+      "$type": "SimpleRobots.Commands.MoveCommand, Assembly-CSharp",
+      "m_moveCommandData": {
+        "Duration": 2.0,
+        "Ease": 25,
+        "TargetPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 5.0
+        }
+      },
+      "Completed": null
+    },
+    "NextNodeId": 737308918,
+    "PreviousNodeId": -1
+  },
+  {
+    "Id": 737308918,
+    "NodePos": {
+      "x": 666.0,
+      "y": 280.0,
+      "z": 0.0
+    },
+    "NodeCommand": {
+      "$type": "SimpleRobots.Commands.RotateCommand, Assembly-CSharp",
+      "m_rotateCommandData": {
+        "Duration": 1.0,
+        "Ease": 4,
+        "RotateMode": 0,
+        "TargetRotation": {
+          "x": 2.0,
+          "y": 4.0,
+          "z": 5.0
+        }
+      },
+      "Completed": null
+    },
+    "NextNodeId": -1,
+    "PreviousNodeId": 983972920
+  }
+]
